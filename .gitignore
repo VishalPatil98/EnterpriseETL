@@ -1,0 +1,52 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python testing and tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment variables and sensitive files
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Generated logs and reports
+Logs/*
+!Logs/.gitkeep
+
+# Incoming runtime files
+Data/Incoming/*
+!Data/Incoming/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.log
+~$*
+
+# Windows files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS files
+.DS_Store
+
+# IDE files
+.idea/
+*.code-workspace
