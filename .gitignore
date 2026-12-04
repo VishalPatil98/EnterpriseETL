@@ -50,3 +50,6 @@ $RECYCLE.BIN/
 # IDE files
 .idea/
 *.code-workspace
+
+# Final test data
+Data/final_test/
