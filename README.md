@@ -2,13 +2,15 @@
 
 ## Project Overview
 
-EnterpriseETL is a Python and Microsoft SQL Server-based ETL automation platform designed to process, validate, and transform Excel-based sales data from multiple source files.
+EnterpriseETL is a Microsoft SQL Server-focused data migration and ETL automation platform designed to process, validate, and transform Excel-based sales data received from multiple branches.
 
-The platform automates the data migration workflow by extracting data from Excel files, loading raw records into SQL Server staging tables, applying SQL-based data quality validations, and separating accepted and rejected records.
+The platform uses Python for ETL orchestration and Excel file processing, while SQL Server and T-SQL handle data staging, data quality validation, record classification, and business reporting.
 
-It also includes file-level duplicate detection using SHA-256 hashing, ETL execution auditing, recovery handling, and automated business reporting.
+The solution loads raw records into SQL Server staging tables, applies business rules through stored procedures, and separates accepted and rejected records along with their respective rejection reasons.
 
-The project demonstrates practical implementation of ETL concepts, SQL development, Python automation, data quality management, and database operations.
+It also includes file-level duplicate detection, ETL execution auditing, recovery handling, and automated generation of business reports in Excel.
+
+The project demonstrates practical implementation of SQL Server development, T-SQL programming, ETL processes, data quality management, and Python-based automation.
 
 ## Project Structure
 
